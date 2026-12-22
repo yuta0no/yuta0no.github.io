@@ -73,6 +73,8 @@ params:
       imageHeight: 200
 
   socialIcons:
+      - name: "googlescholar"
+        url: "https://scholar.google.com/citations?user=pHlUOq4AAAAJ"
       - name: "github"
         url: "https://github.com/yuta0no"
       - name: "linkedin"
